@@ -1,0 +1,3 @@
+-- Campus Lost and Found System
+-- The MySQL export did not contain any stored procedures, functions,
+-- triggers, or events. This file documents that no routines were exported.
