@@ -14,5 +14,4 @@ In MySQL Workbench, open and run `campus_lost_found.sql` to create the database 
 
 The split scripts are also available if you want to import one table at a time.
 
-## Privacy
-Sample names and phone numbers from the local export have been replaced with placeholders before publishing. Do not commit real user contact details or database passwords.
+
